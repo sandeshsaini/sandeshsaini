@@ -7,7 +7,7 @@
 
 | | |
 | :-- | :-- |
-| BCA student and full-stack developer (MERN) | [GitHub](https://github.com/sandeshsaini) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME) |
+| BCA student and full-stack developer (MERN) | [GitHub](https://github.com/sandeshsaini) · [LinkedIn](www.linkedin.com/in/sandesh-saini) |
 
 Building **Smart Billing and Udhaar Manager**, a billing and credit-ledger app for hardware and retail shopkeepers.
 I enjoy solving problems, understanding how systems work underneath, and building software that people actually use.
