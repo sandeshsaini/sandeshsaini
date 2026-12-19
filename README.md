@@ -1,7 +1,6 @@
 <div align="center">
 
 # Sandesh Saini
-
 **Software Developer &nbsp;|&nbsp; Open Source Enthusiast &nbsp;|&nbsp; AI Explorer**
 
 </div>
